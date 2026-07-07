@@ -1,7 +1,10 @@
 {
   "translations": {
     "title": "Dev Container CLI",
+    "description": "Dette arkivet inneholder CLI-en for dev container",
     "context": "Kontekst",
+    "developmentContainer": "En development container lar deg bruke en container som et fullstendig utviklingsmiljø",
+    "currentStatus": "Nåværende status",
     "tryItOut": "Prøv det ut",
     "installScript": "Installasjonsskript",
     "npmInstall": "npm install",
@@ -13,12 +16,14 @@
     "documentation": "Dokumentasjon",
     "contributing": "Bidrag",
     "license": "Lisens",
-    "currentStatus": "Nåværende status",
     "commands": "Kommandoer",
     "options": "Alternativer",
+    "help": "Vis hjelp",
+    "version": "Vis versjonsnummer",
     "preRequisites": "Forutsetninger",
     "toolExamples": "Verktøyeksempler",
     "ciEnvironment": "CI-byggmiljø",
-    "buildingImage": "Bygge bilde fra devcontainer.json"
+    "buildingImage": "Bygge bilde fra devcontainer.json",
+    "congratulations": "Gratulerer"
   }
 }

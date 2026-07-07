@@ -10,6 +10,7 @@
 - ✅ README.md - Fullstendig oversettelse
 - ✅ language.json - Metadata
 - ✅ translations.json - Translatede nøkler
+- ✅ manifest.json - Manifest for integrasjon
 
 ## Bruk som Pionex Custom Language
 
@@ -26,6 +27,7 @@
    - Bruk `language.json` for metadata
    - Bruk `translations.json` for oversettede strenger
    - Bruk `README.md` for dokumentasjon
+   - Bruk `manifest.json` for manifest-data
 
 ### Filstruktur
 ```
@@ -33,6 +35,7 @@ devcontainers-cli-nb/
 ├── README.md                 # Hovedoversettelse
 ├── language.json             # Språkmetadata
 ├── translations.json         # Nøkkel-verdi oversettelser
+├── manifest.json             # Manifest-data
 └── TRANSLATION_INFO.md       # Denne filen
 ```
 
@@ -40,8 +43,13 @@ devcontainers-cli-nb/
 
 ### I Pionex:
 ```javascript
-import * as norwegianBokmål from 'https://raw.githubusercontent.com/magholmen91/pionex-l10n/master/devcontainers-cli-nb/language.json';
+import * as norwegianBokmaål from 'https://raw.githubusercontent.com/magholmen91/pionex-l10n/master/devcontainers-cli-nb/language.json';
 import * as translations from 'https://raw.githubusercontent.com/magholmen91/pionex-l10n/master/devcontainers-cli-nb/translations.json';
+
+const language = {
+  ...norwegianBokmaål,
+  translations: translations.translations
+};
 ```
 
 ## Bidrag og Oppdateringer
