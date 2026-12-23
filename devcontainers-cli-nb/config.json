@@ -1,13 +1,13 @@
 {
   "languageConfig": {
-    "id": "nb",
+    "id": "no",
     "name": "Norsk Bokmål",
     "nativeName": "Norsk Bokmål",
     "englishName": "Norwegian Bokmål",
     "version": "1.0.0",
     "description": "Norwegian Bokmål translation for Dev Container CLI",
     "rtl": false,
-    "pluralRules": "nb"
+    "pluralRules": "no"
   },
   "metadata": {
     "author": "magholmen91",

@@ -15,7 +15,7 @@ Dette er en norsk Bokmål-oversettelse optimalisert for bruk som **custom langua
 ```javascript
 // I Pionex-konfigurasjonen din
 const customLanguage = {
-  id: "nb",
+  id: "no",
   name: "Norsk Bokmål",
   url: "https://raw.githubusercontent.com/magholmen91/pionex-l10n/master/devcontainers-cli-nb/",
   format: "json"
@@ -40,7 +40,7 @@ const norwegianBokmål = {
 
 ```javascript
 Pionex.languages.register(norwegianBokmål);
-Pionex.setLanguage('nb');
+Pionex.setLanguage('no');
 ```
 
 ---
@@ -62,7 +62,7 @@ Pionex.setLanguage('nb');
 
 Alle filer er validert mot JSON Schema:
 
-- ✅ `language.json` - Språkkode: `nb` (ISO 639-1)
+- ✅ `language.json` - Språkkode: `no` (ISO 639-1)
 - ✅ `translations.json` - 22 oversatte nøkler
 - ✅ `config.json` - Pionex-kompatibel
 - ✅ `manifest.json` - Pakkemetadata
@@ -71,7 +71,7 @@ Alle filer er validert mot JSON Schema:
 
 ```json
 {
-  "languageCode": "nb",
+  "languageCode": "no",
   "languageName": "Norsk Bokmål",
   "translationCount": 22,
   "formatVersion": "1.0.0",
@@ -91,7 +91,7 @@ Alle filer er validert mot JSON Schema:
 #### 1. Language Registry
 ```javascript
 {
-  locale: "nb",
+  locale: "no",
   displayName: "Norsk Bokmål",
   configUrl: "https://raw.githubusercontent.com/magholmen91/pionex-l10n/master/devcontainers-cli-nb/config.json"
 }
@@ -112,7 +112,7 @@ async function loadNorwegian() {
 
 #### 3. Fallback Support
 ```javascript
-const fallbackChain = ['nb', 'nn', 'da', 'sv', 'en'];
+const fallbackChain = ['no', 'nn', 'da', 'sv', 'en'];
 // Norwegian Bokmål → Norwegian Nynorsk → Danish → Swedish → English
 ```
 
@@ -137,7 +137,7 @@ Alle disse checkene er passert:
 
 ```javascript
 // HTML
-<html lang="nb">
+<html lang="no">
   <head>
     <meta charset="UTF-8">
     <script src="https://raw.githubusercontent.com/magholmen91/pionex-l10n/master/devcontainers-cli-nb/config.json"></script>
@@ -149,7 +149,7 @@ Alle disse checkene er passert:
 </html>
 
 // JavaScript
-const i18n = new I18n('nb', translations);
+const i18n = new I18n('no', translations);
 const title = i18n.t('title'); // "Dev Container CLI"
 const context = i18n.t('context'); // "Kontekst"
 ```

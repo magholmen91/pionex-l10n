@@ -24,6 +24,8 @@
     "toolExamples": "Verktøyeksempler",
     "ciEnvironment": "CI-byggmiljø",
     "buildingImage": "Bygge bilde fra devcontainer.json",
-    "congratulations": "Gratulerer"
+    "language": "Språk",
+    "congratulations": "Gratulerer",
+    "updated": "Oppdatert"
   }
 }
