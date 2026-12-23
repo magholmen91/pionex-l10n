@@ -1,7 +1,7 @@
 # Oversettingsinformasjon - Dev Container CLI (Norsk Bokmål)
 
 ## Oversikt
-- **Språk:** Norsk Bokmål (nb)
+- **Språk:** Norsk Bokmål (no)
 - **Status:** ✅ Aktiv
 - **Sist oppdatert:** 2026-06-19
 - **Versjon:** 1.0.0
@@ -21,7 +21,7 @@
    https://raw.githubusercontent.com/magholmen91/pionex-l10n/master/devcontainers-cli-nb/
    ```
 
-2. **Språk-ID:** `nb` (Norsk Bokmål)
+2. **Språk-ID:** `no` (Norsk Bokmål)
 
 3. **Last inn ressurser:**
    - Bruk `language.json` for metadata
